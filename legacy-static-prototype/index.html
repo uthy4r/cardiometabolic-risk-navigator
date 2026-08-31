@@ -1,0 +1,49 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1.0" />
+<title>Cardiometabolic Risk Navigator (Prototype)</title>
+<link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+
+<header class="app-header">
+  <div class="app-header__title">
+    <h1>Cardiometabolic Risk Navigator</h1>
+    <span class="app-header__subtitle">Prototype — SRHIN pilot demo, Oyo State</span>
+  </div>
+  <nav class="app-nav">
+    <button id="nav-dashboard" class="app-nav__btn is-active" type="button">CHW Dashboard</button>
+    <button id="nav-intake" class="app-nav__btn" type="button">Patient Chat Intake</button>
+  </nav>
+</header>
+
+<div class="demo-banner">
+  <span><strong>Demo prototype</strong> — all data is mock/seeded. No real patient information should ever be entered here.</span>
+  <button id="reset-data-btn" type="button" class="btn btn--ghost btn--small">Reset demo data</button>
+</div>
+
+<main id="view-dashboard" class="view">
+  <!-- populated by dashboard.js -->
+</main>
+
+<main id="view-intake" class="view" hidden>
+  <!-- populated by chatIntake.js -->
+</main>
+
+<div id="patient-detail-overlay" class="overlay" hidden>
+  <div class="overlay__panel" id="patient-detail-panel"></div>
+</div>
+
+<script src="js/utils.js"></script>
+<script src="js/riskEngine.js"></script>
+<script src="js/careGap.js"></script>
+<script src="js/patientFactory.js"></script>
+<script src="js/seedData.js"></script>
+<script src="js/store.js"></script>
+<script src="js/chatIntake.js"></script>
+<script src="js/dashboard.js"></script>
+<script src="js/main.js"></script>
+</body>
+</html>
